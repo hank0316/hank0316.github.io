@@ -403,7 +403,7 @@ ninja.data = [{
           section: "News",},{id: "news-excited-to-share-that-i-have-joined-prof-yu-meng-s-group-as-a-visiting-research-intern-and-i-m-grateful-for-the-opportunity-to-work-with-the-team",
           title: 'Excited to share that I have joined Prof. Yu Meng’s group as a...',
           description: "",
-          section: "News",},{id: "news-our-new-preprint-adasearch-balancing-parametric-knowledge-and-search-in-large-language-models-via-reinforcement-learning-is-out-we-investigate-how-llm-search-agents-should-balance-parametric-knowledge-and-search-and-propose-adasearch-a-framework-that-teaches-agents-to-explicitly-decide-when-to-search-via-rl-it-achieves-superior-self-knowledge-awareness-without-complex-reward-engineering-and-provides-transparent-decision-making-rationales",
+          section: "News",},{id: "news-our-new-preprint-adasearch-balancing-parametric-knowledge-and-search-in-large-language-models-via-reinforcement-learning-is-out-we-investigate-how-llm-search-agents-should-balance-parametric-knowledge-and-search-and-propose-adasearch-a-framework-that-teaches-agents-to-explicitly-decide-when-to-search-via-rl",
           title: 'Our new preprint AdaSearch: Balancing Parametric Knowledge and Search in Large Language Models...',
           description: "",
           section: "News",},{id: "news-i-m-thrilled-to-announce-that-i-will-join-ucla-as-a-computer-science-ph-d-student-in-fall-2026-where-i-will-be-advised-by-prof-kai-wei-chang",
